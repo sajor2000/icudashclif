@@ -1,0 +1,53 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import path from 'path';
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [react()],
+  resolve: {
+    alias: {
+      "@": path.resolve(__dirname, "./src"),
+      "@/components": path.resolve(__dirname, "./src/components"),
+      "@/contexts": path.resolve(__dirname, "./src/contexts"),
+      "@/types": path.resolve(__dirname, "./src/types"),
+      "@/utils": path.resolve(__dirname, "./src/utils"),
+      "@/services": path.resolve(__dirname, "./src/services"),
+      "@/api": path.resolve(__dirname, "./src/api"),
+      "@/hooks": path.resolve(__dirname, "./src/hooks"),
+    },
+  },
+  server: {
+    port: 3000,
+    proxy: {
+      '/api': {
+        target: 'http://localhost:8000',
+        changeOrigin: true,
+        secure: false,
+      },
+      '/crewai': {
+        target: 'http://localhost:8001',
+        changeOrigin: true,
+        secure: false,
+      }
+    }
+  },
+  build: {
+    outDir: 'dist',
+    assetsDir: 'assets',
+    sourcemap: true,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          vendor: ['react', 'react-dom'],
+          charts: ['recharts'],
+          ui: ['lucide-react', 'motion'],
+          data: ['duckdb-wasm', 'apache-arrow']
+        }
+      }
+    }
+  },
+  optimizeDeps: {
+    include: ['duckdb-wasm']
+  }
+});

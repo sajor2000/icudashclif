@@ -1,0 +1,220 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  /* Slack Light Mode Inspired */
+  --background: #ffffff;
+  --foreground: #1d1c1d;
+  --card: #ffffff;
+  --card-foreground: #1d1c1d;
+  --popover: #ffffff;
+  --popover-foreground: #1d1c1d;
+  --primary: #4a154b;
+  --primary-foreground: #ffffff;
+  --secondary: #f8f8f8;
+  --secondary-foreground: #1d1c1d;
+  --muted: #f8f8f8;
+  --muted-foreground: #616061;
+  --accent: #ecf3ff;
+  --accent-foreground: #1d1c1d;
+  --destructive: #e01e5a;
+  --destructive-foreground: #ffffff;
+  --border: #e1e1e1;
+  --input: #ffffff;
+  --input-background: #ffffff;
+  --switch-background: #e1e1e1;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #4a154b;
+  
+  /* Professional Medical Colors - Light Mode */
+  --medical-success: #36b37e;
+  --medical-success-bg: #e8f5f1;
+  --medical-warning: #ff9500;
+  --medical-warning-bg: #fff4e6;
+  --medical-error: #e01e5a;
+  --medical-error-bg: #ffeef2;
+  --medical-info: #0052cc;
+  --medical-info-bg: #e6f2ff;
+  --medical-neutral: #616061;
+  --medical-neutral-bg: #f8f8f8;
+  
+  --chart-1: #0052cc;
+  --chart-2: #36b37e;
+  --chart-3: #ff9500;
+  --chart-4: #e01e5a;
+  --chart-5: #6b73ff;
+  --radius: 0.5rem;
+  --sidebar: #f8f8f8;
+  --sidebar-foreground: #1d1c1d;
+  --sidebar-primary: #4a154b;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ecf3ff;
+  --sidebar-accent-foreground: #1d1c1d;
+  --sidebar-border: #e1e1e1;
+  --sidebar-ring: #4a154b;
+}
+
+.dark {
+  /* Slack Dark Mode Inspired */
+  --background: #1a1d29;
+  --foreground: #d1d2d3;
+  --card: #222530;
+  --card-foreground: #d1d2d3;
+  --popover: #222530;
+  --popover-foreground: #d1d2d3;
+  --primary: #7b68ee;
+  --primary-foreground: #ffffff;
+  --secondary: #2c2f3c;
+  --secondary-foreground: #d1d2d3;
+  --muted: #2c2f3c;
+  --muted-foreground: #868686;
+  --accent: #1a1d29;
+  --accent-foreground: #d1d2d3;
+  --destructive: #ff6b9d;
+  --destructive-foreground: #ffffff;
+  --border: #383a47;
+  --input: #2c2f3c;
+  --input-background: #2c2f3c;
+  --switch-background: #383a47;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #7b68ee;
+  
+  /* Professional Medical Colors - Dark Mode */
+  --medical-success: #4fc3a3;
+  --medical-success-bg: #1f3832;
+  --medical-warning: #ffab47;
+  --medical-warning-bg: #3d2f1f;
+  --medical-error: #ff6b9d;
+  --medical-error-bg: #3d1f28;
+  --medical-info: #4d9cff;
+  --medical-info-bg: #1f2a3d;
+  --medical-neutral: #868686;
+  --medical-neutral-bg: #2c2f3c;
+  
+  --chart-1: #4d9cff;
+  --chart-2: #4fc3a3;
+  --chart-3: #ffab47;
+  --chart-4: #ff6b9d;
+  --chart-5: #b794f6;
+  --radius: 0.5rem;
+  --sidebar: #1a1d29;
+  --sidebar-foreground: #d1d2d3;
+  --sidebar-primary: #7b68ee;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #2c2f3c;
+  --sidebar-accent-foreground: #d1d2d3;
+  --sidebar-border: #383a47;
+  --sidebar-ring: #7b68ee;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}

@@ -1,0 +1,6 @@
+# CrewAI dependencies for AI agents
+crewai>=0.28.0
+crewai-tools>=0.12.0
+
+# Additional dependencies for medical text analysis
+textstat>=0.7.3  # For reading level analysis

@@ -1,0 +1,88 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+backend/backend.log
+backend/crewai.log
+
+# Build outputs
+dist/
+build/
+*.tgz
+
+# CRITICAL: PHI Protection - Never commit actual medical data
+data/parquet/*.parquet
+data/parquet/*.csv  
+data/parquet/*.json
+data/parquet/*.xlsx
+data/raw/*
+data/samples/*
+data/test/*
+!data/parquet/.gitkeep
+!data/raw/.gitkeep
+!data/samples/.gitkeep
+
+# Any files that might contain PHI
+**/patient_data*
+**/clif_*
+**/medical_*
+**/hospitalization_*
+*.parquet
+*.medical
+*.phi
+
+# Database files that might contain PHI
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# Backup files that might contain PHI  
+*.backup
+*.bak
+*.dump
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Coverage reports
+coverage/
+.coverage
+.nyc_output
+
+# Cache
+.cache/
+.parcel-cache/
+.next/
